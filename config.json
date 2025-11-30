@@ -1,5 +1,5 @@
 {
-    "api_key": "XTJ5XIQ0HXILZCUM",
+    "api_key": "",
     "api_url": "https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol={}&apikey={}",
     "run_mode": "immediate",
     "tickers": {
