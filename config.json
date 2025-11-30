@@ -1,0 +1,19 @@
+{
+    "api_key": "XTJ5XIQ0HXILZCUM",
+    "api_url": "https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol={}&apikey={}",
+    "run_mode": "immediate",
+    "tickers": {
+        "active": [
+            "IBM",
+            "AAPL",
+            "MSFT",
+            "GOOGL",
+            "TSLA",
+            "META",
+            "AMZN",
+            "NVDA",
+            "V"
+        ],
+        "passive": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "api_key": "YOUR_API_KEY_HERE",
+    "api_url": "https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol={}&apikey={}",
+    "run_mode": "scheduled",
+    "tickers": {
+        "active": [
+            "IBM",
+            "AAPL"
+        ],
+        "passive": []
+    }
+}
